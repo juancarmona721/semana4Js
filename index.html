@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <title>Document</title>
+</head>
+<body>
+
+    <div class="container">
+        <div class="row">
+
+            <form id="formTask" class="col-4" action="">
+                <input id="inputTaskName" class="form-control" type="text" placeholder="nombre de la tarea">
+                <input id="inputDate" class="form-control" type="date">
+            
+                <div>
+                <button id="buttonAdd" class="btn btn-primary">Agregar</button>
+                </div>
+            </form>
+            <div class="col-8">
+                <table class="table">
+                    <thead>
+                        <th>Tarea</th>
+                        <th>Fecha</th>
+                        <th>Accion</th>
+                    </thead>
+                    <tbody id="bodyTable">
+
+                    </tbody>
+                </table>
+            </div>
+
+            
+        </div>
+    </div>
+
+</body>
+<script src="app.js"></script>
+</html>
